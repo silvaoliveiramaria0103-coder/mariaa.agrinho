@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte | Futuro Sustentável</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+       
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+       
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                             url('https://picsum.photos/id/1015/2000/1200');
+            background-size: cover;
+            background-position: center;
+        }
+       
+        .section-title {
+            font-family: 'Playfair Display', sans-serif;
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+       
+        .card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+       
+        .card:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-green-700 rounded-2xl flex items-center justify-center text-white text-3xl">🌱</div>
+                    <span class="text-2xl font-bold text-green-800">Agro Forte</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-8 text-lg">
+                    <a href="#sobre" class="nav-link font-medium text-gray-700 hover:text-green-600">Sobre</a>
+                    <a href="#iniciativas" class="nav-link font-medium text-gray-700 hover:text-green-600">Iniciativas</a>
+                    <a href="#equilibrio" class="nav-link font-medium text-gray-700 hover:text-green-600">Equilíbrio</a>
+                    <a href="#impacto" class="nav-link font-medium text-gray-700 hover:text-green-600">Impacto</a>
+                </div>
+
+                <button onclick="document.getElementById('contato').scrollIntoView({ behavior: 'smooth' })"
+                        class="hidden md:block bg-green-700 hover:bg-green-800 text-white px-6 py-3 rounded-full font-semibold transition">
+                    Fale Conosco
+                </button>
+
+                <!-- Hamburger -->
+                <button id="hamburger" class="md:hidden text-3xl text-green-800">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 py-4 border-t">
+                <div class="flex flex-col gap-6 text-lg">
+                    <a href="#sobre" class="nav-link">Sobre Nós</a>
+                    <a href="#iniciativas" class="nav-link">Iniciativas</a>
+                    <a href="#equilibrio" class="nav-link">Equilíbrio</a>
+                    <a href="#impacto" class="nav-link">Impacto</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                    <button onclick="document.getElementById('contato').scrollIntoView({ behavior: 'smooth' })"
+                            class="mt-4 bg-green-700 text-white py-4 rounded-2xl font-semibold">
+                        Fale Conosco
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero-bg min-h-screen flex items-center text-white">
+        <div class="max-w-5xl mx-auto px-6 text-center pt-20">
+            <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                Agro Forte.<br>
+                <span class="text-green-400">Futuro Sustentável</span>
+            </h1>
+            <p class="text-lg md:text-2xl max-w-2xl mx-auto mb-10">
+                Equilíbrio inteligente entre <strong>alta produção</strong> e <strong>sustentabilidade</strong>.
+            </p>
+           
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="document.getElementById('iniciativas').scrollIntoView({ behavior: 'smooth' })"
+                        class="bg-green-600 hover:bg-green-700 px-10 py-5 rounded-2xl text-lg font-semibold transition">
+                    Conheça nossas soluções
+                </button>
+                <button onclick="document.getElementById('equilibrio').scrollIntoView({ behavior: 'smooth' })"
+                        class="border-2 border-white hover:bg-white hover:text-green-900 px-10 py-5 rounded-2xl text-lg font-semibold transition">
+                    Entenda o equilíbrio
+                </button>
+            </div>
+
+            <!-- Stats -->
+            <div class="mt-16 grid grid-cols-3 gap-6 text-center">
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-green-400">+45%</div>
+                    <div class="text-xs md:text-sm text-gray-200">Produtividade</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-green-400">-60%</div>
+                    <div class="text-xs md:text-sm text-gray-200">Emissões CO₂</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-bold text-green-400">120k</div>
+                    <div class="text-xs md:text-sm text-gray-200">Hectares regenerados</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sobre -->
+    <section id="sobre" class="py-20 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="section-title text-4xl md:text-5xl font-bold text-green-900 mb-8">
+                        Agricultura forte,<br>planeta vivo.
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        A <strong>Agro Forte</strong> combina tecnologia, práticas regenerativas e conhecimento tradicional para produzir mais, preservando o meio ambiente.
+                    </p>
+                    <p class="text-lg text-gray-600">
+                        Nosso objetivo é ser referência em equilíbrio entre produtividade e sustentabilidade no agronegócio brasileiro.
+                    </p>
+                </div>
+                <div class="relative">
+                    <img src="https://picsum.photos/id/1077/800/600"
+                         alt="Campo sustentável"
+                         class="rounded-3xl shadow-2xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Iniciativas -->
+    <section id="iniciativas" class="py-20 md:py-24 bg-gradient-to-br from-green-800 to-green-600 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-4xl md:text-5xl font-bold mb-4">Nossas Iniciativas</h2>
+                <p class="text-green-100 text-lg">Soluções que unem tecnologia e natureza</p>
+            </div>
+           
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card bg-white/10 backdrop-blur-lg border border-white/20 p-8 rounded-3xl">
+                    <div class="text-5xl mb-6">🌾</div>
+                    <h3 class="text-2xl font-semibold mb-3">Agricultura de Precisão</h3>
+                    <p class="text-green-100">Drones, sensores e IA para otimizar recursos e reduzir impacto ambiental.</p>
+                </div>
+               
+                <div class="card bg-white/10 backdrop-blur-lg border border-white/20 p-8 rounded-3xl">
+                    <div class="text-5xl mb-6">🌳</div>
+                    <h3 class="text-2xl font-semibold mb-3">Agrofloresta</h3>
+                    <p class="text-green-100">Integração de árvores nativas com produção agrícola, regenerando o solo.</p>
+                </div>
+               
+                <div class="card bg-white/10 backdrop-blur-lg border border-white/20 p-8 rounded-3xl">
+                    <div class="text-5xl mb-6">♻️</div>
+                    <h3 class="text-2xl font-semibold mb-3">Economia Circular</h3>
+                    <p class="text-green-100">Reaproveitamento total de resíduos agrícolas em bioenergia e fertilizantes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equilíbrio -->
+    <section id="equilibrio" class="py-20 md:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-4xl md:text-5xl font-bold text-green-900">Equilíbrio entre Produção e Sustentabilidade</h2>
+            </div>
+           
+            <div class="bg-green-50 rounded-3xl p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="space-y-8">
+                        <div class="flex gap-5">
+                            <span class="text-4xl">📈</span>
+                            <div>
+                                <h4 class="font-semibold text-xl">Produção Inteligente</h4>
+                                <p class="text-gray-600">Mais alimento por hectare sem expandir área plantada.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-5">
+                            <span class="text-4xl">🌱</span>
+                            <div>
+                                <h4 class="font-semibold text-xl">Solo Vivo</h4>
+                                <p class="text-gray-600">Práticas regenerativas que aumentam fertilidade natural.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-2xl mb-6">Pilares do Equilíbrio</h3>
+                        <ul class="space-y-4 text-gray-700">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Conservação da biodiversidade</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Gestão responsável da água</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Inclusão de pequenos produtores</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Redução de emissões de carbono</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-20 bg-green-700 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">Vamos construir o futuro juntos?</h2>
+                    <p class="text-green-100 text-lg">Seja parceiro, produtor ou investidor.</p>
+                   
+                    <div class="mt-10 space-y-6">
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-envelope text-2xl"></i>
+                            <div>contato@agroforte.com.br</div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-phone text-2xl"></i>
+                            <div>(11) 98765-4321</div>
+                        </div>
+                    </div>
+                </div>
+               
+                <form class="space-y-6 bg-white/10 backdrop-blur-lg p-8 rounded-3xl">
+                    <input type="text" placeholder="Seu nome" class="w-full px-6 py-4 rounded-2xl bg-white/20 placeholder:text-white/70 focus:outline-none">
+                    <input type="email" placeholder="Seu e-mail" class="w-full px-6 py-4 rounded-2xl bg-white/20 placeholder:text-white/70 focus:outline-none">
+                    <textarea placeholder="Sua mensagem" rows="5" class="w-full px-6 py-4 rounded-2xl bg-white/20 placeholder:text-white/70 focus:outline-none resize-none"></textarea>
+                    <button type="button" class="w-full bg-white text-green-700 font-semibold py-5 rounded-2xl hover:bg-green-100 transition">
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-2xl font-bold text-white mb-2">Agro Forte</p>
+            <p>Produzindo hoje, preservando o amanhã.</p>
+            <p class="mt-6 text-sm">&copy; 2026 Agro Forte - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        // Menu mobile
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobile-menu');
+       
+        hamburger.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = hamburger.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            }
+        });
+
+        // Close mobile menu when clicking on links
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                const icon = hamburger.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+    </script>
+</body>
+</html>
+
